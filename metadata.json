@@ -1,0 +1,6 @@
+{
+  "name": "Eze's Therapy Session",
+  "description": "A digital sanctuary for clarity, intentional living, and emotional wellness. Discover insights designed to bring clarity, emotional resilience, and practical wellness into your daily routine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
